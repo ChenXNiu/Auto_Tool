@@ -6,6 +6,11 @@ __pycache__/
 *.pyc
 *.pyo
 
+# PyInstaller 打包产物，禁止提交
+dist/
+build/
+*.spec
+
 # 普通虚拟环境 venv/env（忽略）
 venv/
 env/
